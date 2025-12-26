@@ -1,10 +1,6 @@
-# VPN Installer
+# VPN Installer (OpenVPN / WireGuard)
 
-Bash installer for **WireGuard** or **OpenVPN** (Debian/Ubuntu).
+Установка одной командой:
 
-## Usage
 ```bash
-sudo bash install.sh
-```
-
-Client configs will appear in `/root/vpn-clients/`.
+curl -fsSL https://raw.githubusercontent.com/ТВОЙ_НИК/vpn-installer/main/install.sh | sudo bash
